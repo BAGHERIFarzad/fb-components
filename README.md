@@ -500,28 +500,48 @@ See [EXAMPLES.md](./EXAMPLES.md) for more usage patterns.
 
 ---
 
-## Quality
+## Quality and Validation
 
-The current public library is validated with:
+FB Components is validated through automated component tests, accessibility-oriented checks, TypeScript compilation, package-size guards and independent consumer installation tests.
 
-- TypeScript type checking
-- Vitest
-- accessibility-oriented tests
-- ESM builds
-- CommonJS builds
-- TypeScript declaration generation
-- package-size limits
-- packed-package inspection
-- fresh consumer installation verification
-- root export verification
+| Metric | Validated baseline |
+| --- | ---: |
+| Public components | 23 |
+| Component categories | 9 |
+| Passing test files | 24 |
+| Passing automated tests | 317 |
+| Statement coverage | 98.60% |
+| Branch coverage | 98.90% |
+| Function coverage | 100% |
+| Line coverage | 98.60% |
+| Packed package size | Approximately 50 kB |
+| Production dependency audit | 0 reported vulnerabilities |
+| Full dependency audit | 0 reported vulnerabilities |
 
-Release-specific test counts, coverage and package sizes should be obtained from the current validation run rather than historical metrics. The release checks include package-size limits and fresh consumer installation tests.
+These figures reflect the release preparation baseline measured on December 1, 2026. Coverage is measured across all 23 public component implementation files included in the coverage configuration. Audit results and package size may change over time.
+
+### Consumer compatibility validation
+
+Independent fresh installations were verified with React 18.3.1 and React 19.3.1:
+
+- All 23 public root exports in ESM and CommonJS.
+- All nine category entry points in both module formats.
+- Root and category CSS resolution.
+- Strict TypeScript consumer compilation with TypeScript 5.9.3 and matching React type declarations.
+
+These checks validate package integration; they do not replace browser-based interaction testing.
+
+### Release validation
 
 Run the complete release validation locally:
 
 ```bash
 npm run release:check
 ```
+
+The pipeline includes TypeScript checks, automated tests, ESM and CommonJS builds, declaration generation, package-size verification and fresh React 18 and React 19 consumer installation tests.
+
+Accessibility-oriented tests use axe-core in jsdom, with the unsupported color-contrast rule disabled in that environment. Color contrast and visual interaction require separate real-browser validation.
 
 ---
 
