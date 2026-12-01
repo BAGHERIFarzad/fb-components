@@ -246,7 +246,6 @@ describe("LivingWorldLanding", () => {
     for (const name of links) {
       const link = screen.getByRole("link", {
         name,
-        exact: true,
       });
 
       const href = link.getAttribute("href");
