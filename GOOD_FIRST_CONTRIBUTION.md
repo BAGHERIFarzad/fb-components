@@ -187,7 +187,7 @@ Update the same branch, rerun validation, and push the new commits. You do not n
 - Development guide: https://github.com/BAGHERIFarzad/fb-components/blob/main/DEVELOPMENT.md
 - Roadmap: https://github.com/BAGHERIFarzad/fb-components/blob/main/ROADMAP.md
 - Support: https://github.com/BAGHERIFarzad/fb-components/blob/main/SUPPORT.md
-- Live showcase: https://farzadbagheri.fr/en/components
+- Live showcase: https://farzadbagheri.com/en/components
 
 ## Thank You
 

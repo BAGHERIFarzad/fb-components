@@ -20,7 +20,7 @@ Before opening an issue, these resources may already contain what you need:
 
 Live component documentation:
 
-https://farzadbagheri.fr/en/components
+https://farzadbagheri.com/en/components
 
 npm package:
 

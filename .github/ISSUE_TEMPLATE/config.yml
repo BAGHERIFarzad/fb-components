@@ -1,7 +1,7 @@
 blank_issues_enabled: false
 contact_links:
   - name: Documentation
-    url: https://farzadbagheri.fr/en/components
+    url: https://farzadbagheri.com/en/components
     about: Browse the live component catalog and usage guidance.
   - name: npm package
     url: https://www.npmjs.com/package/@farzadbagheri/fb-components

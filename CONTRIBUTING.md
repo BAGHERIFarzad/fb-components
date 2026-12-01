@@ -13,7 +13,7 @@ Check the existing resources first:
 - Support: https://github.com/BAGHERIFarzad/fb-components/blob/main/SUPPORT.md
 - Component API: https://github.com/BAGHERIFarzad/fb-components/blob/main/COMPONENTS.md
 - Examples: https://github.com/BAGHERIFarzad/fb-components/blob/main/EXAMPLES.md
-- Live showcase: https://farzadbagheri.fr/en/components
+- Live showcase: https://farzadbagheri.com/en/components
 
 If an issue already exists, use it as the source of truth. For a new component or larger feature, open a feature request before implementation.
 

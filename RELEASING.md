@@ -129,7 +129,7 @@ The package provides these release scripts:
 
 ```json
 {
-  "release:check": "npm run typecheck && npm run build && npm pack --dry-run",
+  "release:check": "npm run typecheck && npm run test && npm run build && npm run package:size && npm run install-test",
   "release:patch": "npm run release:check && npm version patch",
   "release:minor": "npm run release:check && npm version minor",
   "release:major": "npm run release:check && npm version major"
@@ -139,8 +139,10 @@ The package provides these release scripts:
 `release:check` verifies:
 
 - TypeScript
-- package build
-- npm package contents
+- Vitest test suite
+- package build (ESM, CommonJS, declarations)
+- package-size validation
+- fresh consumer installation validation
 
 The version commands then create:
 
@@ -164,7 +166,7 @@ Check the working tree:
 git status
 ```
 
-The working tree should be clean before creating a version.
+The working tree should be clean before creating a version. Respect the repository branch protection rules: if main requires a pull request, merge the release preparation through a PR, then tag the verified merged version commit. Inspect the actual publish workflow before pushing the tag.
 
 ---
 
@@ -246,8 +248,10 @@ Expected checks:
 
 ```text
 TypeScript       ✅
+Tests            ✅
 Build            ✅
-npm pack dry-run ✅
+Package size     ✅
+Consumer install ✅
 ```
 
 If any check fails, stop and fix the issue before continuing.
@@ -311,7 +315,7 @@ git push origin main
 Push the generated tags:
 
 ```powershell
-git push origin --tags
+git push origin v0.1.2
 ```
 
 Or push one exact tag:
@@ -860,7 +864,7 @@ https://www.npmjs.com/package/@farzadbagheri/fb-components
 Website:
 
 ```text
-https://farzadbagheri.fr/en/components
+https://farzadbagheri.com/en/components
 ```
 
 Releases:
