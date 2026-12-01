@@ -29,11 +29,11 @@ export interface LivingWorldLandingProps {
 
 const DEFAULT_STATS = [
   {
-    value: "22+",
+    value: "23+",
     label: "Components",
   },
   {
-    value: "React 19",
+    value: "React 18/19",
     label: "Ready",
   },
   {
@@ -118,7 +118,10 @@ export function LivingWorldLanding({
         id="living-world-home"
         className="fb-living-world__hero"
       >
-        <div className="fb-living-world__hero-copy">
+        <div
+          id="living-world-about"
+          className="fb-living-world__hero-copy"
+        >
           <p className="fb-living-world__eyebrow">
             <span />
             {eyebrow}
