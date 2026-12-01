@@ -618,7 +618,7 @@ https://github.com/BAGHERIFarzad/fb-components
 
 Documentation:
 
-https://farzadbagheri.fr/en/components
+https://farzadbagheri.com/en/components
 
 ---
 

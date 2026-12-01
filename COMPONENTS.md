@@ -1,4 +1,4 @@
-﻿# FB Components — Component API Reference
+# FB Components — Component API Reference
 Complete API reference for the **23 public components** shipped in:
 
 ```text
@@ -1433,15 +1433,15 @@ Category entry points are recommended for focused imports and smaller CSS usage.
 
 Live catalog:
 
-https\://farzadbagheri.fr/en/components
+https\://farzadbagheri.com/en/components
 
 French catalog:
 
-https\://farzadbagheri.fr/fr/composants
+https\://farzadbagheri.com/fr/composants
 
 MCP documentation:
 
-https\://farzadbagheri.fr/en/components/mcp
+https\://farzadbagheri.com/en/components/mcp
 
 ---
 # License

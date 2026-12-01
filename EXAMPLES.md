@@ -1554,15 +1554,15 @@ import "@farzadbagheri/fb-components/styles.css";
 
 Live catalog:
 
-https\://farzadbagheri.fr/en/components
+https\://farzadbagheri.com/en/components
 
 French catalog:
 
-https\://farzadbagheri.fr/fr/composants
+https\://farzadbagheri.com/fr/composants
 
 MCP documentation:
 
-https\://farzadbagheri.fr/en/components/mcp
+https\://farzadbagheri.com/en/components/mcp
 
 ---
 # License

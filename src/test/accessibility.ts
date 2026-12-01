@@ -1,9 +1,22 @@
+
 import axe from "axe-core";
 
+/**
+ * Runs accessibility checks in the jsdom test environment.
+ *
+ * Color contrast requires real browser rendering and
+ * must be validated separately in browser-based tests.
+ */
 export async function expectNoAccessibilityViolations(
   container: HTMLElement
-) {
-  const results = await axe.run(container);
+): Promise<void> {
+  const results = await axe.run(container, {
+    rules: {
+      "color-contrast": {
+        enabled: false,
+      },
+    },
+  });
 
   if (results.violations.length > 0) {
     const message = results.violations
@@ -15,7 +28,7 @@ export async function expectNoAccessibilityViolations(
         return [
           `${violation.id}: ${violation.help}`,
           violation.description,
-          nodes
+          nodes,
         ].join("\n");
       })
       .join("\n\n");

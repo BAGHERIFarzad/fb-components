@@ -32,7 +32,7 @@ npm install @farzadbagheri/fb-components
 
 Live documentation:
 
-https://farzadbagheri.fr/en/components
+https://farzadbagheri.com/en/components
 
 ---
 

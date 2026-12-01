@@ -1,6 +1,8 @@
-﻿# FB Components
+# FB Components
 
-> Production-minded React + TypeScript components for AI interfaces, motion, dashboards, data visualization, SaaS experiences, and modern product UI.
+> **Build interfaces that feel like products.**
+>
+> Production-minded React and TypeScript components for AI interfaces, SaaS products, dashboards, data visualization, motion and modern web experiences.
 
 [![npm version](https://img.shields.io/npm/v/@farzadbagheri/fb-components?style=flat-square&label=npm)](https://www.npmjs.com/package/@farzadbagheri/fb-components)
 [![npm downloads](https://img.shields.io/npm/dm/@farzadbagheri/fb-components?style=flat-square)](https://www.npmjs.com/package/@farzadbagheri/fb-components)
@@ -9,16 +11,17 @@
 [![React](https://img.shields.io/badge/React-18%20%7C%2019-61DAFB?style=flat-square&logo=react&logoColor=white)](https://react.dev/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-ready-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 
-FB Components is a modern component library for teams building polished React products. It combines expressive visuals with practical package architecture: typed APIs, category entry points, category-specific CSS, React 18/19 support, ESM/CommonJS builds, accessibility-aware patterns, and real consumer-install validation.
+FB Components combines expressive visual design with practical engineering. Build polished React interfaces with reusable components, typed APIs, focused category imports and dedicated stylesheets — while keeping control over your application. Designed for developers and product teams building AI experiences, SaaS applications and interactive web products.
 
-**23 public components · React 18/19 · TypeScript · ESM/CJS · Category imports · Accessibility-aware**
+**23 public components · React 18/19 · TypeScript · ESM/CJS · Category imports · Accessibility-aware · MIT**
 
-[Live Components](https://farzadbagheri.fr/en/components) ·
+[Live Components](https://farzadbagheri.com/en/components) ·
+[MCP Integration](https://farzadbagheri.com/en/components/mcp) ·
 [npm](https://www.npmjs.com/package/@farzadbagheri/fb-components) ·
 [Component API](./COMPONENTS.md) ·
 [Examples](./EXAMPLES.md) ·
-[Why FB Components?](./WHY-FB-COMPONENTS.md) ·
-[Showcase](./SHOWCASE.md)
+[Why FB Components?](https://github.com/BAGHERIFarzad/fb-components/blob/main/WHY-FB-COMPONENTS.md) ·
+[Showcase](https://github.com/BAGHERIFarzad/fb-components/blob/main/SHOWCASE.md)
 
 ---
 
@@ -71,7 +74,7 @@ Many UI libraries optimize either for visual impact or for production ergonomics
 - **Product-oriented** — components for AI interfaces, dashboards, SaaS experiences, motion, data visualization, and landing pages.
 - **Framework-friendly** — works well with modern React tooling including Vite and Next.js.
 
-Read the full positioning guide: [WHY-FB-COMPONENTS.md](./WHY-FB-COMPONENTS.md)
+Read the full positioning guide: [WHY-FB-COMPONENTS.md](https://github.com/BAGHERIFarzad/fb-components/blob/main/WHY-FB-COMPONENTS.md)
 
 ---
 
@@ -308,11 +311,17 @@ The interactive component platform includes:
 
 Explore it here:
 
-**https://farzadbagheri.fr/en/components**
+**https://farzadbagheri.com/en/components**
 
 French:
 
-**https://farzadbagheri.fr/fr/composants**
+**https://farzadbagheri.com/fr/composants**
+
+---
+
+## MCP Integration
+
+The FB Components web platform provides MCP integration guidance for discovering components through compatible AI development tools. Explore the [MCP documentation](https://farzadbagheri.com/en/components/mcp) for setup and usage. MCP access is part of the wider platform, not a server bundled with this npm package.
 
 ---
 
@@ -481,52 +490,58 @@ See [EXAMPLES.md](./EXAMPLES.md) for more usage patterns.
 | --- | --- |
 | [COMPONENTS.md](./COMPONENTS.md) | Public component API reference |
 | [EXAMPLES.md](./EXAMPLES.md) | Practical React, Vite, Next.js, AI UI, dashboard, and accessibility examples |
-| [WHY-FB-COMPONENTS.md](./WHY-FB-COMPONENTS.md) | Positioning and design philosophy |
-| [SHOWCASE.md](./SHOWCASE.md) | Showcase-oriented component overview |
-| [DEVELOPMENT.md](./DEVELOPMENT.md) | Repository structure, testing, package architecture, and development workflow |
-| [CONTRIBUTING.md](./CONTRIBUTING.md) | Contribution guide |
-| [RELEASING.md](./RELEASING.md) | Release process |
-| [SECURITY.md](./SECURITY.md) | Security reporting guidance |
-| [CHANGELOG.md](./CHANGELOG.md) | Release history |
+| [WHY-FB-COMPONENTS.md](https://github.com/BAGHERIFarzad/fb-components/blob/main/WHY-FB-COMPONENTS.md) | Positioning and design philosophy |
+| [SHOWCASE.md](https://github.com/BAGHERIFarzad/fb-components/blob/main/SHOWCASE.md) | Showcase-oriented component overview |
+| [DEVELOPMENT.md](https://github.com/BAGHERIFarzad/fb-components/blob/main/DEVELOPMENT.md) | Repository structure, testing, package architecture, and development workflow |
+| [CONTRIBUTING.md](https://github.com/BAGHERIFarzad/fb-components/blob/main/CONTRIBUTING.md) | Contribution guide |
+| [RELEASING.md](https://github.com/BAGHERIFarzad/fb-components/blob/main/RELEASING.md) | Release process |
+| [SECURITY.md](https://github.com/BAGHERIFarzad/fb-components/blob/main/SECURITY.md) | Security reporting guidance |
+| [CHANGELOG.md](https://github.com/BAGHERIFarzad/fb-components/blob/main/CHANGELOG.md) | Release history |
 
 ---
 
-## Quality
+## Quality and Validation
 
-The current public library is validated with:
+FB Components is validated through automated component tests, accessibility-oriented checks, TypeScript compilation, package-size guards and independent consumer installation tests.
 
-- TypeScript type checking
-- Vitest
-- accessibility-oriented tests
-- ESM builds
-- CommonJS builds
-- TypeScript declaration generation
-- package-size limits
-- packed-package inspection
-- fresh consumer installation verification
-- root export verification
+| Metric | Validated baseline |
+| --- | ---: |
+| Public components | 23 |
+| Component categories | 9 |
+| Passing test files | 24 |
+| Passing automated tests | 317 |
+| Statement coverage | 98.60% |
+| Branch coverage | 98.90% |
+| Function coverage | 100% |
+| Line coverage | 98.60% |
+| Packed package size | Approximately 50 kB |
+| Production dependency audit | 0 reported vulnerabilities |
+| Full dependency audit | 0 reported vulnerabilities |
 
-Current validated test suite:
+These figures reflect the release preparation baseline measured on December 1, 2026. Coverage is measured across all 23 public component implementation files included in the coverage configuration. Audit results and package size may change over time.
 
-```text
-23 test files
-307 passing tests
-100% function coverage across the measured public component set
-```
+### Consumer compatibility validation
 
-Current package validation for `0.1.5`:
+Independent fresh installations were verified with React 18.3.1 and React 19.3.1:
 
-| Metric | Current | Limit |
-| --- | ---: | ---: |
-| Packed size | ~85.7 kB | 100 kB |
-| Unpacked size | ~546.5 kB | 600 kB |
-| Files | 121 | 150 |
+- All 23 public root exports in ESM and CommonJS.
+- All nine category entry points in both module formats.
+- Root and category CSS resolution.
+- Strict TypeScript consumer compilation with TypeScript 5.9.3 and matching React type declarations.
+
+These checks validate package integration; they do not replace browser-based interaction testing.
+
+### Release validation
 
 Run the complete release validation locally:
 
 ```bash
 npm run release:check
 ```
+
+The pipeline includes TypeScript checks, automated tests, ESM and CommonJS builds, declaration generation, package-size verification and fresh React 18 and React 19 consumer installation tests.
+
+Accessibility-oriented tests use axe-core in jsdom, with the unsupported color-contrast rule disabled in that environment. Color contrast and visual interaction require separate real-browser validation.
 
 ---
 
@@ -552,7 +567,7 @@ npm run install-test
 npm run release:check
 ```
 
-See [DEVELOPMENT.md](./DEVELOPMENT.md) for the complete development workflow.
+See [DEVELOPMENT.md](https://github.com/BAGHERIFarzad/fb-components/blob/main/DEVELOPMENT.md) for the complete development workflow.
 
 ---
 
@@ -562,7 +577,7 @@ Contributions, component ideas, bug reports, documentation improvements, and acc
 
 Before contributing, read:
 
-[CONTRIBUTING.md](./CONTRIBUTING.md)
+[CONTRIBUTING.md](https://github.com/BAGHERIFarzad/fb-components/blob/main/CONTRIBUTING.md)
 
 When opening a pull request, please make sure relevant validation passes:
 
@@ -623,7 +638,7 @@ npm:
 
 Live documentation:
 
-**https://farzadbagheri.fr/en/components**
+**https://farzadbagheri.com/en/components**
 
 ---
 

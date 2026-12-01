@@ -1147,7 +1147,7 @@ safe to release
 
 Live component catalog:
 
-https://farzadbagheri.fr/en/components
+https://farzadbagheri.com/en/components
 
 GitHub:
 
